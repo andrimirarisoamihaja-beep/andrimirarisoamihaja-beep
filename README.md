@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <b>ENI · 20 ans · Ambatomena, Fianarantsoa, Madagascar</b>
+  <b>Ambatomena, Fianarantsoa, Madagascar</b>
 </p>
 
 <br>
